@@ -1,0 +1,50 @@
+Intro:
+Every Starter from Main Games
+ 
+Gamecorner (Starlet City):
+Abra, Clefairy, Vulpix, Pikachu, Voltorb, Magnemite, Scyther, Dratini, Larvitar, Porygon
+
+Route 1 (Day):
+Rattata, Lechonk, Pidgey, Mareep, Audino
+
+Route 1 (Night):
+Rattata, Lechonk, Murkrow, Morpeko, Audino
+
+Route 2 (Day):
+Patrat, Lillipup, Rookidee, Pawmi, Roselia
+
+Route 2 (Night):
+Scraggy, Lillipup, Hoothoot, Toxel, Roselia
+
+Neko Forest (Day):
+Eevee, Skitty, Spearow, Farfetch'd (Galar), Pidove, Sprigatito, Shinx, Doduo, Glameow, Litten, Meowth
+
+Neko Forest (Night):
+Meowth (Alola), Meowth (Galar), Purrloin, Zorua, Farfetch'd, Torchic, Taillow, Nickit, Rowlet
+//Not all Pokémon can be found in all grass patches
+
+Rocky Stein Cave U0 (Cave)
+Zubat, Geodude, Onix, Woobat, Nacli
+
+Rocky Stein Cave U0 (Old Rod):
+Magikarp, Barboach
+
+Rocky Stein Cave U0 (Good Rod):
+Magikarp, Barboach, Tympole
+
+Rocky Stein Cave U0 (Super Rod):
+Magikarp, Barboach, Tympole, Mudkip
+
+Rocky Stein Cave U0 (Water):
+Magikarp, Drednaw, Shellos, Binacle, Barboach, Tympole, Marshtomp
+//Currently unavailable because Surf is not available
+
+Rocky Stein Cave U1 (Cave):
+Diglett,Roggenrola, Swinub, Snover, Gligar
+
+Rocky Stein Cave U2 (Cave):
+Swinub, Sneasel, Bergmite, Snorunt, Frigibax
+
+Rocky Stein Cave U2 (Special Encounter):
+Kyurem
+//Not currently available
