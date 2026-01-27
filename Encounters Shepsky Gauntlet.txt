@@ -4,6 +4,10 @@ Every Starter from Main Games
 Gamecorner (Starlet City):
 Abra, Clefairy, Vulpix, Pikachu, Voltorb, Magnemite, Scyther, Dratini, Larvitar, Porygon
 
+Fossil Reviver:
+Lord Helix, Kabuto, Aerodactyl, Lileep, Anorith, Cranidos, Shieldon
+//Fossils can be found in dig spots
+
 Route 1 (Day):
 Rattata, Lechonk, Pidgey, Mareep, Audino
 
