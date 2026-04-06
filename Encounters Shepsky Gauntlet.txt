@@ -52,3 +52,54 @@ Swinub, Sneasel, Bergmite, Snorunt, Frigibax
 Rocky Stein Cave U2 (Special Encounter):
 Kyurem
 //Not currently available
+
+Route 3 (Morning):
+Caterpie, Ralts, Ekans, Kakuna, Plusle, Bulbasaur
+
+Route 3 (Day):
+Caterpie, Ekans, Kakuna, Plusle, Bulbasaur
+
+Route 3 (Evening):
+Weedle, Deino, Whismur, Kakuna, Minun, Turtwig
+
+Route 3 (Night):
+Weedle, Whismur, Kakuna, Minun, Turtwig
+
+Route 4 (Day):
+Exeggcute, Voltorb (Hisui), Magby, Rockruff, Bombirdier, Treecko
+
+Route 4 (Night):
+Sewaddle, Grimer (Alola), Elekid, Rockruff, Noibat, Grookey
+
+Route 4 (Special Encounter):
+Virizion
+//Not currently available
+
+The Deep (Water, Day):
+Magikarp, Wishiwashi, Staryu, Wingull, Krabby, Horsea
+//Currently unavailable because Surf is not available
+
+The Deep (Water, Night):
+Feebas, Slowpoke, Carvanha, Wingull, Shellder, Froakie
+//Currently unavailable because Surf is not available
+
+The Deep (Old Rod):
+Magikarp, Lotad, Finneon
+
+The Deep (Good Rod):
+Magikarp, Lotad, Finneon, Poliwag, Binacle
+
+The Deep (Super Rod):
+Magikarp, Lotad, Finneon, Poliwag, Binacle, Totodile
+
+Route 6 (Day):
+Sunkern, Wurmple, NidoranF, Trumbeak, Tandemaus, Deerling (Spring)
+
+Route 6 (Night):
+Flittle, Blipbug, NidroanM, Chatot, Munchlax, Cufant
+
+Route 7 (Day):
+Applin, Bouffalant, Pansage, Pansear, Panpour, Furret, Cyclizar
+
+Route 7 (Night):
+Spinarak, Chansey, Ferroseed, Larvesta, Ducklett, Smeargle, Axew
